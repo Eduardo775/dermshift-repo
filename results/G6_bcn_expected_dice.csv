@@ -1,0 +1,61 @@
+stratum,mean,median,count,variable,train_domain,indicator
+ALL,0.8465557197950818,0.8877922334130331,17790,all,ham,arch_disagreement
+,0.8181797059629797,0.8663590776852353,954,anatom_site,ham,arch_disagreement
+Head and neck,0.7820189844330876,0.8414325845845662,4608,anatom_site,ham,arch_disagreement
+Lower extremity,0.8680044800902983,0.9090662300438739,3305,anatom_site,ham,arch_disagreement
+Trunk,0.8792406375976468,0.9090662300438739,7124,anatom_site,ham,arch_disagreement
+Upper extremity,0.8580734999744779,0.8877922334130331,1799,anatom_site,ham,arch_disagreement
+Benign,0.8765391279978918,0.9164629403188128,7831,diagnosis_1,ham,arch_disagreement
+Indeterminate,0.7664151196372508,0.8263512672736949,1088,diagnosis_1,ham,arch_disagreement
+Malignant,0.8299164348593945,0.8675043406603482,8871,diagnosis_1,ham,arch_disagreement
+Basal cell carcinoma,0.7923723471035093,0.844968960660818,3676,dx,ham,arch_disagreement
+Benign soft tissue proliferations - Vascular,0.8176350139441766,0.8877922334130331,151,dx,ham,arch_disagreement
+Dermatofibroma,0.8455328807742786,0.8848018591191114,168,dx,ham,arch_disagreement
+Melanoma metastasis,0.7665328319428271,0.8414325845845662,633,dx,ham,arch_disagreement
+"Melanoma, NOS",0.8783912556110471,0.9090662300438739,4003,dx,ham,arch_disagreement
+Nevus,0.8951879080940764,0.92376159139237,5647,dx,ham,arch_disagreement
+Scar,0.7432675000517711,0.800586158247591,314,dx,ham,arch_disagreement
+Seborrheic keratosis,0.8500717614869009,0.8877922334130331,1268,dx,ham,arch_disagreement
+Solar lentigo,0.8207151755722427,0.8626724924793145,283,dx,ham,arch_disagreement
+Solar or actinic keratosis,0.7664151196372508,0.8263512672736949,1088,dx,ham,arch_disagreement
+"Squamous cell carcinoma, NOS",0.8014534290775622,0.844968960660818,559,dx,ham,arch_disagreement
+ALL,0.8315354471156697,0.8848018591191114,17790,all,ham_matched,arch_disagreement
+,0.8119010188858304,0.844968960660818,954,anatom_site,ham_matched,arch_disagreement
+Head and neck,0.7680216279836191,0.8263512672736949,4608,anatom_site,ham_matched,arch_disagreement
+Lower extremity,0.8495825877457033,0.8877922334130331,3305,anatom_site,ham_matched,arch_disagreement
+Trunk,0.8642026482036014,0.9090662300438739,7124,anatom_site,ham_matched,arch_disagreement
+Upper extremity,0.842116871662124,0.8848018591191114,1799,anatom_site,ham_matched,arch_disagreement
+Benign,0.8633371663785758,0.9090662300438739,7831,diagnosis_1,ham_matched,arch_disagreement
+Indeterminate,0.7467252348952909,0.800586158247591,1088,diagnosis_1,ham_matched,arch_disagreement
+Malignant,0.8138637356229356,0.844968960660818,8871,diagnosis_1,ham_matched,arch_disagreement
+Basal cell carcinoma,0.7786892341033842,0.8263512672736949,3676,dx,ham_matched,arch_disagreement
+Benign soft tissue proliferations - Vascular,0.8114917033030271,0.8626724924793145,151,dx,ham_matched,arch_disagreement
+Dermatofibroma,0.8339870735020829,0.8626724924793145,168,dx,ham_matched,arch_disagreement
+Melanoma metastasis,0.7585475005185702,0.8263512672736949,633,dx,ham_matched,arch_disagreement
+"Melanoma, NOS",0.8596936788810511,0.8877922334130331,4003,dx,ham_matched,arch_disagreement
+Nevus,0.8823555914820957,0.9164629403188128,5647,dx,ham_matched,arch_disagreement
+Scar,0.7305410764600132,0.800586158247591,314,dx,ham_matched,arch_disagreement
+Seborrheic keratosis,0.8351952115362498,0.8675043406603482,1268,dx,ham_matched,arch_disagreement
+Solar lentigo,0.8023633322534156,0.8414325845845662,283,dx,ham_matched,arch_disagreement
+Solar or actinic keratosis,0.7467252348952909,0.800586158247591,1088,dx,ham_matched,arch_disagreement
+"Squamous cell carcinoma, NOS",0.7796229154882263,0.8263512672736949,559,dx,ham_matched,arch_disagreement
+ALL,0.8045085694491263,0.844968960660818,17790,all,isic2018,arch_disagreement
+,0.7806757921014699,0.8414325845845662,954,anatom_site,isic2018,arch_disagreement
+Head and neck,0.7233285896873618,0.754410322035078,4608,anatom_site,isic2018,arch_disagreement
+Lower extremity,0.8303328129540395,0.8848018591191114,3305,anatom_site,isic2018,arch_disagreement
+Trunk,0.8448931128029935,0.8877922334130331,7124,anatom_site,isic2018,arch_disagreement
+Upper extremity,0.8177187999634037,0.8626724924793145,1799,anatom_site,isic2018,arch_disagreement
+Benign,0.8441746037565565,0.8877922334130331,7831,diagnosis_1,isic2018,arch_disagreement
+Indeterminate,0.6838811413902186,0.7037751020049413,1088,diagnosis_1,isic2018,arch_disagreement
+Malignant,0.7842873911227374,0.8414325845845662,8871,diagnosis_1,isic2018,arch_disagreement
+Basal cell carcinoma,0.7350473473127115,0.754410322035078,3676,dx,isic2018,arch_disagreement
+Benign soft tissue proliferations - Vascular,0.7802789099828162,0.8414325845845662,151,dx,isic2018,arch_disagreement
+Dermatofibroma,0.810121417117693,0.844968960660818,168,dx,isic2018,arch_disagreement
+Melanoma metastasis,0.7202885233361987,0.754410322035078,633,dx,isic2018,arch_disagreement
+"Melanoma, NOS",0.8459022255602201,0.8873430951743077,4003,dx,isic2018,arch_disagreement
+Nevus,0.8684590449989684,0.9090662300438739,5647,dx,isic2018,arch_disagreement
+Scar,0.684759820748067,0.7037751020049413,314,dx,isic2018,arch_disagreement
+Seborrheic keratosis,0.8117537789114315,0.844968960660818,1268,dx,isic2018,arch_disagreement
+Solar lentigo,0.7360501980588467,0.7553261605308935,283,dx,isic2018,arch_disagreement
+Solar or actinic keratosis,0.6838811413902186,0.7037751020049413,1088,dx,isic2018,arch_disagreement
+"Squamous cell carcinoma, NOS",0.7393383787815763,0.800586158247591,559,dx,isic2018,arch_disagreement

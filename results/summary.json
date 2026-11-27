@@ -1,0 +1,24 @@
+{
+  "excluded_eval_images": 0,
+  "excluded_bcn_images": 0,
+  "G1": 126,
+  "dominance": {
+    "acquisition": 0.036,
+    "population": 0.733,
+    "architecture": 0.006,
+    "dataset": 0.225
+  },
+  "gap_dominance_dice": {
+    "acquisition": 0.035,
+    "population": 0.855,
+    "architecture": 0.01,
+    "dataset": 0.101
+  },
+  "gap_dominance_nsd_1pct": {
+    "acquisition": 0.476,
+    "population": 0.377,
+    "architecture": 0.08,
+    "dataset": 0.067
+  },
+  "S4_rows": 252
+}

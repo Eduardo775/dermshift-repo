@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "DermShift: annotation conventions and cross-dataset shift in dermoscopic lesion segmentation"
+authors:
+  - name: "Anonymous authors"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Where the boundary is drawn: annotation conventions drive cross-dataset shift in dermoscopic lesion segmentation"
+  authors:
+    - name: "Anonymous authors"
+  notes: "Manuscript under double-blind review."

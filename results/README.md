@@ -1,0 +1,34 @@
+# Results
+
+Analysis outputs of the 63 models (seven architectures x three training sets x seeds 42-44), i.e. every
+number reported in the paper. Produced by `python scripts/run.py analyze`, `duplicate-masks` and
+`scripts/seed_analyses.py`. File prefixes follow Table 2 of the paper (G: pre-specified, S: secondary or post hoc).
+
+| Files | Analysis |
+|---|---|
+| `G1_gap_tests.csv` | paired in-domain vs out-of-domain gap, all metrics (mean, bootstrap CI, Wilcoxon, Holm, rank-biserial `r_rb`) |
+| `G2_gap_vs_tolerance.csv`, `G2_area_bias.csv`, `G2_sign_reversal.csv` | boundary tolerance, area bias and sign reversal |
+| `G3G4_mixed_model_coefficients.csv`, `G3G4_dominance.csv` | mixed-effects model of out-of-domain Dice and dominance analysis |
+| `G3_interventions.csv` | test-time colour normalisation and hair removal |
+| `G4_reweighting.csv` | population reweighting |
+| `G6_failure_prediction.csv`, `G6_bcn_expected_dice.csv` | label-free failure indicators (AURC) and BCN20000 expected Dice |
+| `S1_*.csv` | mixed model of the paired gap |
+| `S2_*.csv` | evaluation on the ISIC 2018 validation partition |
+| `S3_*.csv`, `gt_shape_descriptors.csv` | reference-mask descriptors and tightness |
+| `S4_*.csv` | area bias after removing gross failures |
+| `S5_*.csv` | training vs test masks of the same photograph (61 duplicate pairs) |
+| `S6_seed_null.csv` | between-seed null for boundary concentration (`scripts/seed_analyses.py`) |
+| `seed_pair_sensitivity.csv` | paired gap for each of the 3 x 3 seed combinations (`scripts/seed_analyses.py`) |
+| `domain_map.csv` | Fréchet distance and MMD between datasets |
+| `descriptors_*.csv` | per-image acquisition and population descriptors |
+| `per_image_long.csv.gz` | per-image metrics of every model and seed (gzip; read directly with pandas) |
+| `per_image_seed_avg.csv` | per-image metrics averaged over seeds (input of all tests) |
+| `summary.json` | counts of excluded images and dominance shares |
+
+In `G2_area_bias.csv` and `S2_area_bias_isic_val.csv`, `ci95_low`/`ci95_high` are the bootstrap interval of the
+mean log area ratio, not of the median. The bootstrap intervals in `S6_seed_null.csv` and
+`seed_pair_sensitivity.csv` depend on the random seed; the last digit may differ from the paper.
+
+The full-HAM10000 runs with seeds 42 and 43 (13 runs) were retrained with the released partition after the
+analyses had been specified (Appendix of the paper, pre-specification timeline); all files here use the
+retrained runs.
