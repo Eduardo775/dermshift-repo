@@ -6,7 +6,7 @@ authors:
 license: MIT
 preferred-citation:
   type: article
-  title: "Where the boundary is drawn: annotation conventions drive cross-dataset shift in dermoscopic lesion segmentation"
+  title: "The Cross-Dataset Gap in Dermoscopic Skin Lesion Segmentation Is Concentrated at the Lesion Border"
   authors:
     - name: "Anonymous authors"
   notes: "Manuscript under double-blind review."
