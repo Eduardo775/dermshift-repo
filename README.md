@@ -1,7 +1,6 @@
 # DermShift
 
-Code, training logs and analysis outputs for *Where the boundary is drawn: annotation conventions drive
-cross-dataset shift in dermoscopic lesion segmentation*.
+Code, training logs and analysis outputs for *The Cross-Dataset Gap in Dermoscopic Skin Lesion Segmentation Is Concentrated at the Lesion Border*.
 
 The study trains seven segmentation architectures on HAM10000, on a size-matched HAM10000 subset and on
 ISIC 2018 (three seeds each, 63 models), evaluates them on HAM10000, ISIC 2018 and PH2 with paired per-image
