@@ -12,6 +12,10 @@ number reported in the paper. Produced by `python scripts/run.py analyze`, `dupl
 | `G3_interventions.csv` | test-time colour normalisation and hair removal |
 | `G4_reweighting.csv` | population reweighting |
 | `G6_failure_prediction.csv`, `G6_bcn_expected_dice.csv` | label-free failure indicators (AURC) and BCN20000 expected Dice |
+| `G6_indicators_per_image.csv` | per-image seed and architecture disagreement, entropy and observed Dice on the labelled out-of-domain sets |
+| `G6_isotonic_lodo.csv` | leave-one-dataset-out validation of the isotonic map (`scripts/isotonic_lodo.py`) |
+| `G6_bcn_indicators_per_image.csv` | per-image disagreement, expected Dice and metadata of BCN20000 |
+| `G6_bcn_strata_ci.csv` | BCN20000 expected Dice per stratum with 95% bootstrap CI (`scripts/bcn_strata_ci.py`) |
 | `S1_*.csv` | mixed model of the paired gap |
 | `S2_*.csv` | evaluation on the ISIC 2018 validation partition |
 | `S3_*.csv`, `gt_shape_descriptors.csv` | reference-mask descriptors and tightness |
@@ -26,8 +30,8 @@ number reported in the paper. Produced by `python scripts/run.py analyze`, `dupl
 | `summary.json` | counts of excluded images and dominance shares |
 
 In `G2_area_bias.csv` and `S2_area_bias_isic_val.csv`, `ci95_low`/`ci95_high` are the bootstrap interval of the
-mean log area ratio, not of the median. The bootstrap intervals in `S6_seed_null.csv` and
-`seed_pair_sensitivity.csv` depend on the random seed; the last digit may differ from the paper.
+mean log area ratio, not of the median. `S6_seed_null.csv`, `seed_pair_sensitivity.csv` and `G6_bcn_strata_ci.csv` use 10,000 bootstrap resamples with
+seed 2026.
 
 The full-HAM10000 runs with seeds 42 and 43 (13 runs) were retrained with the released partition after the
 analyses had been specified (Appendix of the paper, pre-specification timeline); all files here use the
