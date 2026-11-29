@@ -1,12 +1,17 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the paper."
+message: "If you use this code, please cite the paper below."
 title: "DermShift: annotation conventions and cross-dataset shift in dermoscopic lesion segmentation"
-authors:
-  - name: "Anonymous authors"
+version: "1.0.0"
+date-released: "2026-12-01"
 license: MIT
+authors:
+  - family-names: "Sánchez-Jiménez"
+    given-names: "Eduardo"
 preferred-citation:
   type: article
-  title: "The Cross-Dataset Gap in Dermoscopic Skin Lesion Segmentation Is Concentrated at the Lesion Border"
+  title: "Where the Boundary Is Drawn: Annotation Differences and Cross-Dataset Error in Dermoscopic Lesion Segmentation"
   authors:
-    - name: "Anonymous authors"
-  notes: "Manuscript under double-blind review."
+    - family-names: "Sánchez-Jiménez"
+      given-names: "Eduardo"
+  year: 2026
+  notes: "Manuscript under review."
