@@ -1,8 +1,9 @@
 # Results
 
 Analysis outputs of the 63 models (seven architectures x three training sets x seeds 42-44), i.e. every
-number reported in the paper. Produced by `python scripts/run.py analyze`, `duplicate-masks` and
-`scripts/seed_analyses.py`. File prefixes follow Table 2 of the paper (G: pre-specified, S: secondary or post hoc).
+number reported in the paper. Produced by `python scripts/run.py analyze`, `duplicate-masks`,
+`scripts/seed_analyses.py`, `scripts/isotonic_lodo.py` and `scripts/bcn_strata_ci.py`. File prefixes follow
+Table 2 of the paper (G: pre-specified, S: secondary or post hoc).
 
 | Files | Analysis |
 |---|---|
@@ -14,7 +15,7 @@ number reported in the paper. Produced by `python scripts/run.py analyze`, `dupl
 | `G6_failure_prediction.csv`, `G6_bcn_expected_dice.csv` | label-free failure indicators (AURC) and BCN20000 expected Dice |
 | `G6_indicators_per_image.csv` | per-image seed and architecture disagreement, entropy and observed Dice on the labelled out-of-domain sets |
 | `G6_isotonic_lodo.csv` | leave-one-dataset-out validation of the isotonic map (`scripts/isotonic_lodo.py`) |
-| `G6_bcn_indicators_per_image.csv` | per-image disagreement, expected Dice and metadata of BCN20000 |
+| `G6_bcn_indicators_per_image.csv` | per-image disagreement, expected Dice and metadata (diagnosis, anatomical site) of BCN20000 |
 | `G6_bcn_strata_ci.csv` | BCN20000 expected Dice per stratum with 95% bootstrap CI (`scripts/bcn_strata_ci.py`) |
 | `S1_*.csv` | mixed model of the paired gap |
 | `S2_*.csv` | evaluation on the ISIC 2018 validation partition |
@@ -30,8 +31,13 @@ number reported in the paper. Produced by `python scripts/run.py analyze`, `dupl
 | `summary.json` | counts of excluded images and dominance shares |
 
 In `G2_area_bias.csv` and `S2_area_bias_isic_val.csv`, `ci95_low`/`ci95_high` are the bootstrap interval of the
-mean log area ratio, not of the median. `S6_seed_null.csv`, `seed_pair_sensitivity.csv` and `G6_bcn_strata_ci.csv` use 10,000 bootstrap resamples with
-seed 2026.
+mean log area ratio, not of the median. `S6_seed_null.csv`, `seed_pair_sensitivity.csv` and
+`G6_bcn_strata_ci.csv` use 10,000 bootstrap resamples with seed 2026.
+
+The BCN20000 expected Dice values are estimates from an isotonic map of architecture disagreement, not
+measurements; `G6_isotonic_lodo.csv` reports how far the map's level was off on held-out labelled datasets.
+In `G6_bcn_strata_ci.csv`, the diagnostic class "Indeterminate" contains the same 1,088 images as the diagnosis
+"Solar or actinic keratosis"; the two rows differ only by bootstrap noise.
 
 The full-HAM10000 runs with seeds 42 and 43 (13 runs) were retrained with the released partition after the
 analyses had been specified (Appendix of the paper, pre-specification timeline); all files here use the
