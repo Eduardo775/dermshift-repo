@@ -1,6 +1,6 @@
 # DermShift
 
-Code, training logs and analysis outputs for *The Cross-Dataset Gap in Dermoscopic Skin Lesion Segmentation Is Concentrated at the Lesion Border*.
+Code, training logs and analysis outputs for *Where the Boundary Is Drawn: Annotation Differences and Cross-Dataset Error in Dermoscopic Lesion Segmentation*.
 
 The study trains seven segmentation architectures on HAM10000, on a size-matched HAM10000 subset and on
 ISIC 2018 (three seeds each, 63 models), evaluates them on HAM10000, ISIC 2018 and PH2 with paired per-image
@@ -67,7 +67,13 @@ Stand-alone scripts, run after `analyze` (`<A>` = `<project_root>/results/analys
 python scripts/fig_failure_split.py   --results <A> --out <F>   # failure_aurc, bcn_expected_dice
 python scripts/fig_domain_distance.py --results <A> --out <F>   # domain_distance
 python scripts/seed_analyses.py <A>/per_image_long.csv <A>      # S6 and seed-pair sensitivity
+python scripts/isotonic_lodo.py --runs <project_root>/runs --avg <A>/per_image_seed_avg.csv --out <A>
+python scripts/bcn_strata_ci.py --runs <project_root>/runs --manifests <project_root>/manifests --analysis <A>
 ```
+
+`isotonic_lodo.py` validates the isotonic map from disagreement to expected Dice by leaving out one labelled
+dataset at a time; `bcn_strata_ci.py` reports the BCN20000 expected Dice per stratum with bootstrap confidence
+intervals (run `isotonic_lodo.py` first). Both cache their per-image indicators, which are released in `results/`.
 
 `prepare` installs the partitions released in `data/`, so the same images are used in every set. `queue` can be
 stopped at any time and resumes from the last checkpoint. Single runs can be launched with `train` and
@@ -114,7 +120,8 @@ python scripts/make_training_summary.py <project_root>/runs logs/training_summar
 | Test-time interventions | `interventions` |
 | Factor attribution and reweighting | tables `table_dominance`, `table_reweighting` |
 | Label-free failure indicators | `failure_aurc` (`fig_failure_split.py`) |
-| BCN20000 expected Dice | `bcn_expected_dice` (`fig_failure_split.py`) |
+| BCN20000 expected Dice | `bcn_expected_dice` (`fig_failure_split.py`); per stratum with CIs: `results/G6_bcn_strata_ci.csv` |
+| Leave-one-dataset-out validation of the isotonic map | `results/G6_isotonic_lodo.csv` (`isotonic_lodo.py`) |
 | Robustness to gross failures (S4) | `area_bias_no_failures`, table `table_robustness` |
 | Between-seed null (S6), seed-pair sensitivity | `results/S6_seed_null.csv`, `results/seed_pair_sensitivity.csv` |
 | Best-epoch gain, cascade gate | `scripts/training_log_checks.py logs` |
