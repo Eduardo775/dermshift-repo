@@ -1,0 +1,61 @@
+variable,stratum,train_domain,n,mean,ci95_low,ci95_high
+All images,All images,ham,17790,0.8466,0.8448,0.8483
+Anatomical site,Head and neck,ham,4608,0.782,0.7778,0.7863
+Anatomical site,Lower extremity,ham,3305,0.868,0.8645,0.8713
+Anatomical site,Trunk,ham,7124,0.8792,0.8771,0.8814
+Anatomical site,Unknown,ham,954,0.8182,0.8097,0.8265
+Anatomical site,Upper extremity,ham,1799,0.8581,0.8532,0.8628
+Diagnosis (class),Benign,ham,7831,0.8765,0.8742,0.8788
+Diagnosis (class),Indeterminate,ham,1088,0.7664,0.7576,0.7749
+Diagnosis (class),Malignant,ham,8871,0.8299,0.8273,0.8325
+Diagnosis,Basal cell carcinoma,ham,3676,0.7924,0.7881,0.7967
+Diagnosis,Benign soft tissue proliferations - Vascular,ham,151,0.8176,0.7949,0.8386
+Diagnosis,Dermatofibroma,ham,168,0.8455,0.8315,0.8583
+Diagnosis,Melanoma metastasis,ham,633,0.7665,0.7542,0.7784
+Diagnosis,"Melanoma, NOS",ham,4003,0.8784,0.8756,0.8811
+Diagnosis,Nevus,ham,5647,0.8952,0.8929,0.8974
+Diagnosis,Scar,ham,314,0.7433,0.7271,0.7594
+Diagnosis,Seborrheic keratosis,ham,1268,0.8501,0.8441,0.856
+Diagnosis,Solar lentigo,ham,283,0.8207,0.8053,0.8348
+Diagnosis,Solar or actinic keratosis,ham,1088,0.7664,0.7578,0.7749
+Diagnosis,"Squamous cell carcinoma, NOS",ham,559,0.8015,0.7913,0.8114
+All images,All images,ham_matched,17790,0.8315,0.8297,0.8333
+Anatomical site,Head and neck,ham_matched,4608,0.768,0.7637,0.7722
+Anatomical site,Lower extremity,ham_matched,3305,0.8496,0.8459,0.8532
+Anatomical site,Trunk,ham_matched,7124,0.8642,0.8619,0.8666
+Anatomical site,Unknown,ham_matched,954,0.8119,0.8035,0.8198
+Anatomical site,Upper extremity,ham_matched,1799,0.8421,0.8368,0.8472
+Diagnosis (class),Benign,ham_matched,7831,0.8633,0.8608,0.8657
+Diagnosis (class),Indeterminate,ham_matched,1088,0.7467,0.7378,0.7553
+Diagnosis (class),Malignant,ham_matched,8871,0.8139,0.8113,0.8164
+Diagnosis,Basal cell carcinoma,ham_matched,3676,0.7787,0.7745,0.7829
+Diagnosis,Benign soft tissue proliferations - Vascular,ham_matched,151,0.8115,0.792,0.8299
+Diagnosis,Dermatofibroma,ham_matched,168,0.834,0.8191,0.8474
+Diagnosis,Melanoma metastasis,ham_matched,633,0.7585,0.7475,0.7692
+Diagnosis,"Melanoma, NOS",ham_matched,4003,0.8597,0.8568,0.8625
+Diagnosis,Nevus,ham_matched,5647,0.8824,0.8798,0.8848
+Diagnosis,Scar,ham_matched,314,0.7305,0.7137,0.7471
+Diagnosis,Seborrheic keratosis,ham_matched,1268,0.8352,0.8288,0.8412
+Diagnosis,Solar lentigo,ham_matched,283,0.8024,0.7885,0.8157
+Diagnosis,Solar or actinic keratosis,ham_matched,1088,0.7467,0.738,0.7555
+Diagnosis,"Squamous cell carcinoma, NOS",ham_matched,559,0.7796,0.7684,0.7904
+All images,All images,isic2018,17790,0.8045,0.8024,0.8065
+Anatomical site,Head and neck,isic2018,4608,0.7233,0.7188,0.7278
+Anatomical site,Lower extremity,isic2018,3305,0.8303,0.8262,0.8344
+Anatomical site,Trunk,isic2018,7124,0.8449,0.8423,0.8476
+Anatomical site,Unknown,isic2018,954,0.7807,0.7718,0.7893
+Anatomical site,Upper extremity,isic2018,1799,0.8177,0.8118,0.8233
+Diagnosis (class),Benign,isic2018,7831,0.8442,0.8415,0.8468
+Diagnosis (class),Indeterminate,isic2018,1088,0.6839,0.6746,0.6925
+Diagnosis (class),Malignant,isic2018,8871,0.7843,0.7814,0.7871
+Diagnosis,Basal cell carcinoma,isic2018,3676,0.735,0.7305,0.7397
+Diagnosis,Benign soft tissue proliferations - Vascular,isic2018,151,0.7803,0.7579,0.8013
+Diagnosis,Dermatofibroma,isic2018,168,0.8101,0.7936,0.8256
+Diagnosis,Melanoma metastasis,isic2018,633,0.7203,0.7081,0.7323
+Diagnosis,"Melanoma, NOS",isic2018,4003,0.8459,0.8427,0.8491
+Diagnosis,Nevus,isic2018,5647,0.8685,0.8657,0.8711
+Diagnosis,Scar,isic2018,314,0.6848,0.6697,0.6996
+Diagnosis,Seborrheic keratosis,isic2018,1268,0.8118,0.8049,0.8185
+Diagnosis,Solar lentigo,isic2018,283,0.7361,0.7192,0.7526
+Diagnosis,Solar or actinic keratosis,isic2018,1088,0.6839,0.675,0.6926
+Diagnosis,"Squamous cell carcinoma, NOS",isic2018,559,0.7393,0.7274,0.7511

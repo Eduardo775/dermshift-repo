@@ -1,0 +1,13 @@
+indicator,held_out_set,train_domain,n,observed_mean,spearman_rho,expected_mean_lodo,mean_error_lodo,mae_lodo,expected_mean_insample,mean_error_insample,mae_insample
+arch_disagreement,ham10000_val,isic2018,1002,0.9174,-0.8265,0.8647,-0.0527,0.0697,0.8837,-0.0337,0.0533
+arch_disagreement,isic2018_test,ham,1000,0.8815,-0.5777,0.9246,0.0431,0.0564,0.901,0.0194,0.0479
+arch_disagreement,isic2018_test,ham_matched,1000,0.8763,-0.6164,0.916,0.0398,0.0556,0.8927,0.0164,0.048
+arch_disagreement,ph2,ham,200,0.9206,-0.6475,0.9183,-0.0022,0.0341,0.9204,-0.0002,0.0325
+arch_disagreement,ph2,ham_matched,200,0.9163,-0.5995,0.9129,-0.0034,0.0369,0.9145,-0.0018,0.0353
+arch_disagreement,ph2,isic2018,200,0.9119,-0.6224,0.9034,-0.0086,0.0389,0.9035,-0.0085,0.0382
+seed_disagreement,ham10000_val,isic2018,1002,0.9174,-0.8288,0.8534,-0.064,0.0789,0.8796,-0.0378,0.0567
+seed_disagreement,isic2018_test,ham,1000,0.8815,-0.608,0.923,0.0415,0.0546,0.8994,0.0179,0.0477
+seed_disagreement,isic2018_test,ham_matched,1000,0.8763,-0.6538,0.9216,0.0453,0.0553,0.897,0.0208,0.0475
+seed_disagreement,ph2,ham,200,0.9206,-0.6583,0.9194,-0.0012,0.0333,0.9218,0.0012,0.0313
+seed_disagreement,ph2,ham_matched,200,0.9163,-0.6442,0.9154,-0.0009,0.0371,0.917,0.0008,0.035
+seed_disagreement,ph2,isic2018,200,0.9119,-0.7188,0.907,-0.005,0.0371,0.9058,-0.0061,0.036
