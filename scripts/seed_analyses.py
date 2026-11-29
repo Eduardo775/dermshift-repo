@@ -13,7 +13,7 @@ Outputs:
 Definitions (Appendix B of the paper)
     Paired gap      mean over images of (in-domain - out-of-domain), per-image values averaged over seeds, in pp.
     R0              mean|dNSD| / mean|dDice| over images and the three seed pairs of the in-domain model.
-    Excess          NSD gap - R0 * Dice gap. CI: 2,000 bootstrap resamples of images, R0 re-estimated in each.
+    Excess          NSD gap - R0 * Dice gap. CI: 10,000 bootstrap resamples of images, R0 re-estimated in each.
     Seed pairs      gap computed for each of the 3 x 3 in-domain/out-of-domain seed combinations;
                     CI: 10,000 bootstrap resamples of images.
 Bootstrap intervals depend on the random seed (RNG_SEED); the last digit may differ from the paper.
@@ -45,7 +45,7 @@ def wide(L, arch, dom, st, metric):
             .pivot_table(index="image_id", columns="seed", values=metric).sort_index())
 
 
-def s6(L, rng, n_boot=2000):
+def s6(L, rng, n_boot=10000):
     rows = []
     for tau in TAUS:
         for name in ("HAM->ISIC test", "ISIC->HAM val"):
