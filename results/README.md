@@ -1,8 +1,6 @@
-# Results
-
 Analysis outputs of the 63 models (seven architectures x three training sets x seeds 42-44), i.e. every
 number reported in the paper. Produced by `python scripts/run.py analyze`, `duplicate-masks`,
-`scripts/seed_analyses.py`, `scripts/isotonic_lodo.py` and `scripts/bcn_strata_ci.py`. File prefixes follow
+`scripts/seed_analyses.py`, `scripts/s6val.py`, `scripts/isotonic_lodo.py` and `scripts/bcn_strata_ci.py`. File prefixes follow
 Table 2 of the paper (G: pre-specified, S: secondary or post hoc).
 
 | Files | Analysis |
@@ -23,6 +21,7 @@ Table 2 of the paper (G: pre-specified, S: secondary or post hoc).
 | `S4_*.csv` | area bias after removing gross failures |
 | `S5_*.csv` | training vs test masks of the same photograph (61 duplicate pairs) |
 | `S6_seed_null.csv` | between-seed null for boundary concentration (`scripts/seed_analyses.py`) |
+| `S6_isic_val_10000.csv` | between-seed null on the ISIC 2018 validation partition, at tolerances of 0.5%, 1% and 2% (`scripts/s6val.py`) |
 | `seed_pair_sensitivity.csv` | paired gap for each of the 3 x 3 seed combinations (`scripts/seed_analyses.py`) |
 | `domain_map.csv` | Fréchet distance and MMD between datasets |
 | `descriptors_*.csv` | per-image acquisition and population descriptors |
@@ -31,8 +30,14 @@ Table 2 of the paper (G: pre-specified, S: secondary or post hoc).
 | `summary.json` | counts of excluded images and dominance shares |
 
 In `G2_area_bias.csv` and `S2_area_bias_isic_val.csv`, `ci95_low`/`ci95_high` are the bootstrap interval of the
-mean log area ratio, not of the median. `S6_seed_null.csv`, `seed_pair_sensitivity.csv` and
-`G6_bcn_strata_ci.csv` use 10,000 bootstrap resamples with seed 2026.
+mean log area ratio, not of the median. `S6_seed_null.csv`, `S6_isic_val_10000.csv`,
+`seed_pair_sensitivity.csv` and `G6_bcn_strata_ci.csv` use 10,000 bootstrap resamples with seed 2026.
+
+To reproduce `S6_isic_val_10000.csv`, run from the repository root (`results/` is this folder):
+
+```
+python scripts/s6val.py results/per_image_long.csv.gz results/S6_isic_val_10000.csv
+```
 
 The BCN20000 expected Dice values are estimates from an isotonic map of architecture disagreement, not
 measurements; `G6_isotonic_lodo.csv` reports how far the map's level was off on held-out labelled datasets.
